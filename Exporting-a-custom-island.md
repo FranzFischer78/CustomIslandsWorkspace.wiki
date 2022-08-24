@@ -2,7 +2,7 @@
 
 Get the editortools from the repository and import them into your project https://github.com/FranzFischer78/CustomIslandsWorkspace/raw/main/customislandtools.unitypackage
 
-To build an Island Bundle 
+To build an Island Bundle, right click on the project panel then go Custom Islands -> Build Island Bundles
 
 ![grafik](https://user-images.githubusercontent.com/65179097/186373634-c2744ea7-f2f1-4421-8762-0c779bdf0888.png)
 
